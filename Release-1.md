@@ -6,7 +6,5 @@
 
 ## RF03 - O aplicativo deverá manter os registros de entrada e saída do usuário no laboratório atualizados no servidor.
 
-## RF09 - O aplicativo deve, ao final do dia (em um horário configurado no servidor), registrar a saída  de  quaisquer usuários autenticados do laboratório que
-ainda estejam presentes.
 
 
