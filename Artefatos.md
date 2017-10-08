@@ -6,5 +6,6 @@
 * [Diagrama de Casos de Uso]()
 * [Diagrama de Componentes]()
 * [Diagrama de Banco de Dados]()
+* [Layouts de Interface Humano-Computador]()
 
 
