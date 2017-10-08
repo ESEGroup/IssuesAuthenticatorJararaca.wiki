@@ -7,3 +7,5 @@
 ## RF05 - O aplicativo deve notificar os usuários autenticados caso tenha desligado uma máquina automaticamente no mesmo laboratório em que esses usuários estão.
 
 ## RF07 - O aplicativo deve notificar aos responsáveis autenticados caso seja detectada uma falha de comunicação entre os componentes do Issues Monitoring.
+
+## RF10 - O aplicativo deve notificar ao responsável do laboratório para que ele apague as luzes caso não existam usuários presentes em algum laboratório.
