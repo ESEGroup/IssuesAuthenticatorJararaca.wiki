@@ -4,5 +4,5 @@
 * [Plano de Projeto](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Plano%20de%20Projeto.pdf)
 * [Diagrama de Classes](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Diagrama%20de%20Classes.png?raw=true)
 * [Layouts de Interface Humano-Computador](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Interface.pdf)
-
+* [Documentação de Interoperabilidade](Documentação-de-Interoperabilidade)
 
