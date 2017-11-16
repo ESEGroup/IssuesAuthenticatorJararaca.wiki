@@ -94,7 +94,7 @@ Todos esses atributos são opcionais e não serão retornados caso o usuário n�
 ]
 ```
 
-### POST /authenticator/preferencias/<lab>
+### POST /authenticator/preferencias/\<lab\>
 
 Essa request é enviada para alterar as preferências do usuário com relação a um laboratório.
 
@@ -113,7 +113,7 @@ Se as preferências estiverem fora da zona de conforto, o servidor responde com 
 * `umidade_min` - Umidade mínima (em porcentagem de volume) dentro da zona de conforto.
 * `umidade_max` - Umidade máxima (em porcentagem de volume) dentro da zona de conforto.
 
-### POST /authenticator/entrada/<lab>
+### POST /authenticator/entrada/\<lab\>
 
 Essa request é enviada quando o usuário está entrando no laboratório.
 
@@ -123,7 +123,7 @@ O servidor deve responder com o código 204 (No Content) se a request foi proces
 
 Caso o usuário já esteja no laboratório de acordo com o banco de dados, a request falha silenciosamente, retornando o mesmo código (204).
 
-### POST /authenticator/saida/<lab>
+### POST /authenticator/saida/\<lab\>
 
 Essa request é enviada quando o usuário está saindo do laboratório.
 
