@@ -1,5 +1,9 @@
 # Dívida Técnica
 
+- [Issues Monitoring API] Criar rota (/authenticator/entrada) conforme especificado na [documentação de interoperabilidade](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/wiki/Documenta%C3%A7%C3%A3o-de-Interoperabilidade)
+- [Issues Monitoring API] Criar rota (/authenticator/saida) conforme especificado na [documentação de interoperabilidade](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/wiki/Documenta%C3%A7%C3%A3o-de-Interoperabilidade)
+
+
 # Requisitos
 
 ## RF08 - O aplicativo deverá permitir ao usuário registrar e manter suas preferências ambientais para cada um dos diferentes laboratórios.
