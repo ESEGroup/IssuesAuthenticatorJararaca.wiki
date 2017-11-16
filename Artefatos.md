@@ -5,6 +5,6 @@
 * [Diagrama de Classes](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Diagrama%20de%20Classes.png?raw=true)
 * Layouts de Interface Humano-Computador
   * [Versão inicial](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Interface.pdf)
-  * [c](DocumentaçãoInterfaceAplicativoR2)
+  * [Versão - release 2](DocumentaçãoInterfaceAplicativoR2)
 * [Documentação de Interoperabilidade](Documentação-de-Interoperabilidade)
 
