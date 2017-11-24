@@ -11,6 +11,7 @@ A comunicação é feita através do protocolo HTTP utilizando os princípios RE
 Todas as requests devem informar a header `Authorization`, de acordo com a **RFC 7617**.
 
 1. O usuário informa seu nome de usuário e senha ao aplicativo.
+**O nome de usuário é o ID do MyDenox, e a senha é um código fornecido por um administrador do sistema.**
 
 2. O aplicativo concatena o nome de usuário e senha, separados por um único caractere dois-pontos (":").
 
