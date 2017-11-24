@@ -136,10 +136,21 @@ Caso o usuário não esteja no laboratório de acordo com o banco de dados, a re
 
 ### GET /authenticator/notificacoes
 
-Essa request é enviada pelo aplicativo de acordo com uma frequência especificada pelo usuário, requisitando as notificações disponíveis.
+Essa request é enviada pelo aplicativo para obter as notificações no momento da autenticação no aplicativo.
 
 O servidor deve responder com o código 200 (OK) se a request foi processada corretamente, e um vetor de objetos com o seguinte atributo:
 
+* `titulo`: Uma string contendo o título da notificação.
 * `mensagem`: Uma string contendo a mensagem da notificação.
 
 Caso não haja notificações, a resposta é um vetor vazio (`[]`).
+
+### GET /authenticator/notificacoes/\<data\>
+
+Essa request é enviada de acordo com uma frequência especificada pelo usuário, requisitando as notificações disponíveis que ocorreram entre a data e hora especificadas e a data e hora atual.
+
+`<data>` refere-se à data mínima que uma notificação deve ter ocorrido para ser respondida nessa requisição, no formato Unix time.
+
+Por exemplo, se o aplicativo quiser saber quais as notificações ocorerram desde a timestamp 1511537455 até a hora atual, a URL a ser requisitada deverá ser `/authenticator/notificacoes/1511537455`.
+
+A resposta segue o mesmo padrão do método `GET /authenticator/notificacoes`.
