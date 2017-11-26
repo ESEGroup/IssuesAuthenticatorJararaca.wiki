@@ -8,3 +8,4 @@ Planejamento
 
 Documentos
 * [Artefatos do Projeto](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/wiki/Artefatos)
+* [Documentação de Interoperabilidade](../Documentação-de-Interoperabilidade)
