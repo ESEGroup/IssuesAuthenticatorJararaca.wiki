@@ -7,5 +7,5 @@
   * [Versão inicial](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Interface.pdf)
   * [Versão - release 2](DocumentaçãoInterfaceAplicativoR2)
 * [Documentação de Interoperabilidade](Documentação-de-Interoperabilidade)
-* [Manual do Usuário](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual.pdf)
+* [Manual do Usuário e Instalação](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual.pdf)
 * [Manual de instalação](manual-de-instalacao)
