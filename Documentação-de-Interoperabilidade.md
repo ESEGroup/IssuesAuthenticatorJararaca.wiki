@@ -6,6 +6,10 @@ Esse documento visa descrever a interoperabilidade entre o aplicativo do Issues 
 
 A comunicação é feita através do protocolo HTTP utilizando os princípios REST, e a notação utilizada para representar os dados transferidos é JSON.
 
+## Versão modificada do Issues Monitoring
+
+Foi necessário a criação de um fork do IssuesMonitoring para que as mudanças descritas a seguir fossem implementadas. Essas mudanças estão disponíveis no repositório https://github.com/gabrielsoldani/IssuesMonitoring.
+
 ## Autenticação
 
 Todas as requests devem informar a header `Authorization`, de acordo com a **RFC 7617**.
