@@ -6,7 +6,10 @@
 * Layouts de Interface Humano-Computador
   * [Versão inicial](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Interface.pdf)
   * [Versão - release 2](DocumentaçãoInterfaceAplicativoR2)
+  * [Versão - release 3](DocumentaçãoInterfaceAplicativoR3)
 * [Documentação de Interoperabilidade](Documentação-de-Interoperabilidade)
 * [Casos de Teste de Unidade](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Casos%20de%20Teste%20da%20Unidade.pdf)
-* [Manual do Usuário e Instalação](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual.pdf)
+* Manual do Usuário e Instalação
+  * [Manual do Usuário e Instalação - release 2](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual.pdf)
+  * [Manual do Usuário e Instalação - release 3](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual.pdf)
 * [Documento de Caso de testes](cap-de-testes)
