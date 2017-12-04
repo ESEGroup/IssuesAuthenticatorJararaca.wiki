@@ -55,6 +55,38 @@ Caso o usuário não exista, a senha esteja incorreta, ou a autenticação não 
 
 ## Métodos
 
+### GET /authenticator/laboratorios
+
+Essa request é enviada para solicitar os laboratórios a qual o usuário está autorizado a registrar entrada e saída.
+
+A resposta deverá conter um vetor de objetos com os seguintes artibutos:
+
+* `id` - O código identificador do laboratório a qual esse objeto se refere.
+* `nome` - O nome do laboratório a qual esse objeto se refere.
+* `wifi` - O nome (SSID) da rede Wi-Fi desse laboratório, se houver, ou `null` caso contrário.
+
+#### Exemplo de resposta:
+
+```json
+[
+    {
+        "id": 1,
+        "nome": "Laboratório 1 A",
+        "wifi": "redelab1"
+    },
+    {
+        "id": 2,
+        "nome": "Laboratório 2 B",
+        "wifi": null
+    },
+    {
+        "id": 3,
+        "nome": "Laboratório 3 C",
+        "wifi": "RedeLaboratorioC"
+    }
+]
+```
+
 ### GET /authenticator/preferencias
 
 Essa request é enviada para solicitar as preferências do usuário para todos os laboratórios.
