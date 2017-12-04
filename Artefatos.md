@@ -13,4 +13,5 @@
   * [Manual do Usuário e Instalação - release 2](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual.pdf)
   * [Manual do Usuário - release 3](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual%20do%20Usuário.pdf)
   * [Manual de Instalação - release 3](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Authenticator%20-%20Manual%20de%20Instalação.pdf)
+* [Manual de Upgrade do Issues Monitoring](https://github.com/ESEGroup/IssuesAuthenticatorJararaca/blob/master/artefatos/Issues%20Monitoring%20-%20Manual%20de%20Upgrade.pdf)
 * [Documento de Caso de testes](cap-de-testes)
